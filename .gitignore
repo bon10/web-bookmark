@@ -8,6 +8,8 @@ infra/**/.terraform.lock.hcl
 infra/**/.terragrunt-cache/
 **/**/.infracost
 infra/env.hcl
+# infra/modules/terragrunt.hcl の generate "provider" が実行のたびに上書き生成するため
+infra/modules/**/provider.tf
 
 # Next.js build output
 .next/
