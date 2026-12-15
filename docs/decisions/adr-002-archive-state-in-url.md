@@ -87,8 +87,8 @@
 
 一覧はすでに全件を持っているため、並べ替えもページ送りもクライアント側で完結する。Next の router で遷移するとサーバーコンポーネントが再実行され、DB への問い合わせが毎回走る。`pushState` / `replaceState` は router と同期することが公式ドキュメントに明記されているので、URL だけを書き換えれば足りる。
 
-> "`pushState` and `replaceState` calls integrate into the Next.js Router, allowing you to sync with `usePathname` and `useSearchParams`."
-> （`node_modules/next/dist/docs/01-app/01-getting-started/04-linking-and-navigating.md`）
+> "Next.js integrates `pushState` and `replaceState` calls into the router, so components that render with `usePathname` or `useSearchParams` update when the URL changes."
+> （`node_modules/next/dist/docs/app/getting-started/linking-and-navigating.md`）
 
 ### 3. 覚えるのは「見え方」だけにする（Intent 3）
 
